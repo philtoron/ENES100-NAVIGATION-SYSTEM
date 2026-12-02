@@ -1,3 +1,7 @@
+# Original ver. created by Alyssa Wang
+# 
+# Modified by Thomas Xanthos - 261202
+
 #include "Arduino.h"
 #include "Enes100.h"
 
@@ -186,7 +190,7 @@ void moveUp(float tolerance, float y, float target) {
        setMotor1(-255);
        setMotor2(-255);
        y = Enes100.getY();
-       delay(500);
+       delay(5);
    }
    setMotor1(0);
    setMotor2(0);
@@ -198,7 +202,7 @@ void moveDown(float tolerance, float y, float target) {
        setMotor1(255);
        setMotor2(255);
        y = Enes100.getY();
-       delay(500);
+       delay(5);
    }
    setMotor1(0);
    setMotor2(0);
@@ -230,7 +234,7 @@ void turnLeftOrRight(float tolerance, float y, float theta) {
 
        theta = Enes100.getTheta();
        difference = angleDifference(target, theta);
-       delay(500);
+       delay(5);
    }
 
 
@@ -247,14 +251,14 @@ void faceUpOrDown(float tolerance, float y, float theta) {
                setMotor1(255);
                setMotor2(-255);
                theta = Enes100.getTheta();
-               delay(500);
+               delay(5);
            }
        } else if (theta > target + tolerance) {
            while (theta > target + tolerance) {
                setMotor1(-255);
                setMotor2(255);
                theta = Enes100.getTheta();
-               delay(500);
+               delay(5);
            }
        }
        setMotor1(0);
@@ -266,14 +270,14 @@ void faceUpOrDown(float tolerance, float y, float theta) {
                setMotor1(180);
                setMotor2(-180);
                theta = Enes100.getTheta();
-               delay(500);
+               delay(5);
            }
        } else if (theta > target + tolerance) {
            while (theta > target + tolerance) {
                setMotor1(-180);
                setMotor2(180);
                theta = Enes100.getTheta();
-               delay(500);
+               delay(5);
            }
        }
        setMotor1(0);
