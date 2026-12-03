@@ -1,4 +1,4 @@
-/*
+/*TEST
   nav_code.ino  -  ENES100 OTV navigation (Data Extraction mission)
   Board: Arduino UNO R4 WiFi
 
